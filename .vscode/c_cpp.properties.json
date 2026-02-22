@@ -1,0 +1,26 @@
+{
+  "configurations": [
+    {
+      "name": "UEFI",
+      "includePath": [
+        "/usr/include/efi",
+        "/usr/include/efi/x86_64",
+        "/usr/include/efi/protocol",
+        "/usr/include"
+      ],
+      "defines": ["EFI_FUNCTION_WRAPPER", "__x86_64__", "GNU_EFI_USE_MS_ABI"],
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "c11",
+      "intelliSenseMode": "linux-gcc-x64",
+      "browse": {
+        "path": [
+          "/usr/include/efi",
+          "/usr/include/efi/x86_64",
+          "/usr/include/efi/protocol"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}
